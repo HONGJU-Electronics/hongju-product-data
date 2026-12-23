@@ -6,7 +6,9 @@
 
 [Official product images](images/README.md) · [GitHub image index](https://github.com/HONGJU-Electronics/hongju-product-data/tree/main/images)
 
-HONGJU Electronics approved publication of these owned product images on GitHub and Hugging Face. Copyright is reserved. Publication grants no open licence or additional commercial or model-training rights.
+**[HONGJU Proprietary Materials — All Rights Reserved](RIGHTS.md)**
+
+For product information, selection and technical reference. Prior written permission is required for additional reuse, subject to applicable law and platform terms.
 
 **Version 0.2.0 · 125 models · 6 product categories · 755 verified parameter observations**
 

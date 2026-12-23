@@ -6,7 +6,9 @@
 
 [官方产品图片](images/README.zh-CN.md) · [GitHub image index](https://github.com/HONGJU-Electronics/hongju-product-data/tree/main/images)
 
-宏聚负责人已统一批准本批自有产品图片在 GitHub 和 Hugging Face 公开发布。宏聚保留版权。公开访问不授予开放许可或额外的商业使用及模型训练许可。
+**宏聚专有资料｜保留所有权利** · [HONGJU Proprietary Materials — All Rights Reserved](RIGHTS.md)
+
+供产品信息查阅、选型和技术参考。除适用法律或平台协议允许的情形外，其他再利用须事先取得书面授权。
 
 **版本 0.2.0 · 125 个型号 · 6 类产品 · 755 条已核对参数**
 
