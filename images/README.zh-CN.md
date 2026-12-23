@@ -4,7 +4,9 @@
 
 产品资源 v0.3.0 收录 125 个 S04 型号的 129 张原始实物照片，按型号与产品资料关联。照片仅说明可见外观，规格以型号资料为准。
 
-宏聚负责人已统一批准本批自有产品图片在 GitHub 和 Hugging Face 公开发布。宏聚保留版权。公开访问不授予开放许可或额外的商业使用及模型训练许可。
+**宏聚专有资料｜保留所有权利** · [HONGJU Proprietary Materials — All Rights Reserved](../RIGHTS.md)
+
+供产品信息查阅、选型和技术参考。除适用法律或平台协议允许的情形外，其他再利用须事先取得书面授权。
 
 [CSV](images.csv) · [JSONL](images.jsonl) · [Hugging Face image_index](https://huggingface.co/datasets/HONGJUElectronics/hongju-product-data/viewer/image_index/train)
 

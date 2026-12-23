@@ -4,7 +4,9 @@
 
 Product resource v0.3.0 includes 129 original photos for 125 S04 models. Match by model. Photos show the product appearance; use the model datasheet for specifications.
 
-HONGJU Electronics approved publication of these owned product images on GitHub and Hugging Face. Copyright is reserved. Publication grants no open licence or additional commercial or model-training rights.
+**[HONGJU Proprietary Materials — All Rights Reserved](../RIGHTS.md)**
+
+For product information, selection and technical reference. Prior written permission is required for additional reuse, subject to applicable law and platform terms.
 
 [CSV](images.csv) · [JSONL](images.jsonl) · [Hugging Face image_index](https://huggingface.co/datasets/HONGJUElectronics/hongju-product-data/viewer/image_index/train)
 
