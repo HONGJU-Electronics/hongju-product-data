@@ -2,6 +2,12 @@
 
 # 宏聚电子产品技术资料
 
+**产品资源 v0.3.0** · 官方实物图 129 张，对应 125 个型号。原规格数据版本为 S04 v0.2.0。
+
+[官方产品图片](images/README.zh-CN.md) · [GitHub image index](https://github.com/HONGJU-Electronics/hongju-product-data/tree/main/images)
+
+宏聚负责人已统一批准本批自有产品图片在 GitHub 和 Hugging Face 公开发布。宏聚保留版权。公开访问不授予开放许可或额外的商业使用及模型训练许可。
+
 **版本 0.2.0 · 125 个型号 · 6 类产品 · 755 条已核对参数**
 
 涵盖船型开关、按钮开关、金属按钮开关、轻触开关、AC 电源输入座和保险丝座。原厂 PDF 由宏聚官网提供。

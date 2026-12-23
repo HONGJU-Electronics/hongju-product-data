@@ -2,6 +2,12 @@
 
 # HONGJU Electronics Product Data
 
+**Product resource v0.3.0** · 129 original photos for 125 models. Specification records use S04 data v0.2.0.
+
+[Official product images](images/README.md) · [GitHub image index](https://github.com/HONGJU-Electronics/hongju-product-data/tree/main/images)
+
+HONGJU Electronics approved publication of these owned product images on GitHub and Hugging Face. Copyright is reserved. Publication grants no open licence or additional commercial or model-training rights.
+
 **Version 0.2.0 · 125 models · 6 product categories · 755 verified parameter observations**
 
 Manufacturer-reference specifications for rocker, pushbutton, metal pushbutton and tactile switches, AC power inlets and fuse holders. The original PDFs are served by the HONGJU website.
